@@ -97,12 +97,6 @@ Aplicación web orientada a la gestión hotelera, con funcionalidades relacionad
 
 Proyecto web desarrollado con Astro y TypeScript.
 
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NivekSE02&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NivekSE02&layout=compact&theme=tokyonight&hide_border=true)
-
 ## Contacto
 
 - [GitHub](https://github.com/NivekSE02)
